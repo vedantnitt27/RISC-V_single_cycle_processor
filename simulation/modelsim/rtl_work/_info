@@ -1,0 +1,395 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/simulation/modelsim
+vadder
+Z1 !s110 1764843389
+!i10b 1
+!s100 jXE67fZjiCj2W4l?`i:H?0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IiL9?cUY3eB3eIg>[KJoLG0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1759326022
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/adder.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/adder.v
+!i122 13
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1764843389.000000
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/adder.v|
+!i113 1
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work +incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components
+Z9 tCvgOpt 0
+valu
+R1
+!i10b 1
+!s100 MOc9cjbKeUT8>8S12Ecj@0
+R2
+IlIV9cV_`LJ8TXXfD8RdIP0
+R3
+R0
+w1759572143
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu.v
+!i122 12
+L0 3 43
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu.v|
+!i113 1
+R7
+R8
+R9
+valu_decoder
+R1
+!i10b 1
+!s100 INo;M_JL1?IfN^zehDXaE2
+R2
+IHhg0gI[1;3LC22W0FC[ai0
+R3
+R0
+w1759556276
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu_decoder.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu_decoder.v
+!i122 11
+L0 4 32
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/alu_decoder.v|
+!i113 1
+R7
+R8
+R9
+vcontroller
+R1
+!i10b 1
+!s100 4_MHeVLSh25F71TAW:BEO1
+R2
+I:RA9mj41gbDAZ4:[oSUYa2
+R3
+R0
+w1759550891
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/controller.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/controller.v
+!i122 10
+Z10 L0 4 25
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/controller.v|
+!i113 1
+R7
+R8
+R9
+vdata_mem
+Z11 !s110 1764843388
+!i10b 1
+!s100 TK__k?;3gMLI_4JW?IVfW3
+R2
+I8=kBci>PF=:]=4CP]OTBm2
+R3
+R0
+w1760268612
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/data_mem.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/data_mem.v
+!i122 2
+L0 4 77
+R5
+r1
+!s85 0
+31
+Z12 !s108 1764843388.000000
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/data_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/data_mem.v|
+!i113 1
+R7
+Z13 !s92 -vlog01compat -work work +incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code
+R9
+vdatapath
+R1
+!i10b 1
+!s100 G@R?4Z`4K3XBgAMXz73:Q3
+R2
+IR4LMjR0>6=GeVndX39fEW1
+R3
+R0
+w1759557635
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/datapath.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/datapath.v
+!i122 9
+L0 3 51
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/datapath.v|
+!i113 1
+R7
+R8
+R9
+vimm_extend
+R11
+!i10b 1
+!s100 KCY0HN8a_SDDT@o^3341e2
+R2
+I>^]F9Gb^ZnPRC_9fFeJK=0
+R3
+R0
+R4
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/imm_extend.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/imm_extend.v
+!i122 8
+L0 3 21
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/imm_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/imm_extend.v|
+!i113 1
+R7
+R8
+R9
+vinstr_mem
+R1
+!i10b 1
+!s100 _2]cbk6YNQ9ECcKm2oV;A0
+R2
+I`M7k<i2TfNY<3gQ>djW<40
+R3
+R0
+w1759422801
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/instr_mem.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/instr_mem.v
+!i122 14
+L0 4 18
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/instr_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/instr_mem.v|
+!i113 1
+R7
+R13
+R9
+vmain_decoder
+R11
+!i10b 1
+!s100 B0Gg_o6fQZLLeGGB3B:NR1
+R2
+INHa@zo9j:F67XgiNljO;B2
+R3
+R0
+w1759552127
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/main_decoder.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/main_decoder.v
+!i122 7
+L0 4 44
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/main_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/main_decoder.v|
+!i113 1
+R7
+R8
+R9
+vmux2
+R11
+!i10b 1
+!s100 O<Ld`3jD6QL?6PIEe_QAk1
+R2
+IlaDB@3?Mc?A`bD3kE[S0D0
+R3
+R0
+R4
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux2.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux2.v
+!i122 6
+Z14 L0 4 9
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux2.v|
+!i113 1
+R7
+R8
+R9
+vmux4
+R11
+!i10b 1
+!s100 V4YdM>hK^I8CMb?cH8Cej3
+R2
+IQR9n0H:eWN=Ii5`MS5lg50
+R3
+R0
+R4
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux4.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux4.v
+!i122 5
+R14
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/mux4.v|
+!i113 1
+R7
+R8
+R9
+vreg_file
+R11
+!i10b 1
+!s100 z2]InGk0[gjzdlc7_WWYI1
+R2
+Ifazl7G]cGKl`7R0>7QQaB3
+R3
+R0
+R4
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reg_file.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reg_file.v
+!i122 4
+L0 8 27
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reg_file.v|
+!i113 1
+R7
+R8
+R9
+vreset_ff
+R11
+!i10b 1
+!s100 c1I5T0L8]]ZK0dn2hg0_F0
+R2
+IDJlfh_NVY_d@>kmN=jncS3
+R3
+R0
+R4
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reset_ff.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reset_ff.v
+!i122 3
+L0 4 12
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reset_ff.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/components/reset_ff.v|
+!i113 1
+R7
+R8
+R9
+vriscv_cpu
+R11
+!i10b 1
+!s100 R^W;7C]7XZ7L9n?k7=0bX1
+R2
+IPKGYB31f]10@<4iQWNO@R3
+R3
+R0
+w1759550959
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/riscv_cpu.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/riscv_cpu.v
+!i122 1
+L0 4 23
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/riscv_cpu.v|
+!i113 1
+R7
+R13
+R9
+vt1c_riscv_cpu
+R11
+!i10b 1
+!s100 _06EPmW0mYWo69XjmhmhY3
+R2
+IU>[X47Mjhhz=la;RGj21F1
+R3
+R0
+w1759474890
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/t1c_riscv_cpu.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/t1c_riscv_cpu.v
+!i122 0
+R10
+R5
+r1
+!s85 0
+31
+R12
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/t1c_riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/code/t1c_riscv_cpu.v|
+!i113 1
+R7
+R13
+R9
+vtb
+R1
+!i10b 1
+!s100 3lMj:0B^XkCNJJiBLB9Bo0
+R2
+IU>Gn9SV:QkB^K<1B_^mT82
+R3
+R0
+w1759424554
+8D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/.test/tb.v
+FD:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/.test/tb.v
+!i122 15
+L0 3 532
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/.test|D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/.test/tb.v|
+!i113 1
+R7
+!s92 -vlog01compat -work work +incdir+D:/Vedant/NIT/E_Yantra/mb_4865_task1c/t1c_riscv_cpu/.test
+R9
